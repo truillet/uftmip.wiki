@@ -3,7 +3,7 @@
 ## Introduction à l'interaction homme-machine
 * [support de cours](https://github.com/truillet/uftmip/blob/master/m2ice/Cours/survol_ihm_3_5.pdf)
 * [conception de systèmes interactifs](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/BE_csi_v1.81.pdf)
-* [bureau d'études/projet]()
+* [bureau d'études/projet](https://github.com/truillet/uftmip/blob/master/m2ice/TP/sujet_BE_2019.pdf)
 
 ### Quelques liens "à lire"
 * [50 ans d'interaction homme-machine](https://interstices.info/50-ans-dinteraction-homme-machine-retours-vers-le-futur/)
