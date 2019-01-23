@@ -12,6 +12,11 @@
 
 ## [Processing.org](https://wwww.processing.org)
 * [support de cours](https://github.com/truillet/uftmip/blob/master/m2ice/Cours/processing.pdf)
-* [travaux pratiques Processing.org]()
 
-* [fiches non documentées de Processing.org](https://github.com/truillet/processing/wiki)
+### Quelques exemples avancés en Processing
+ * [myClock: yet another clock](https://github.com/truillet/international/blob/master/ostfalia/code/myClock.zip)
+ * [myPieMenu: un Pie Menu](https://github.com/truillet/international/blob/master/ostfalia/code/myPieMenu.zip)
+ * [TopCodeAlarm: une alarme animée sur un TopCode](https://github.com/truillet/international/blob/master/ostfalia/code/TopCodeAlarm.zip)
+ * [mySlogans:différents slogans affichés (avec usage de threads)](https://github.com/truillet/international/blob/master/ostfalia/code/mySlogans.zip)
+
+### [fiches non documentées de Processing.org](https://github.com/truillet/processing/wiki)
