@@ -1,7 +1,9 @@
 # Réseaux 1ère année
 * [Introduction aux réseaux informatiques](https://github.com/truillet/uftmip/blob/master/cesi/introduction_reseaux.pdf)
 * [Transmission des données](https://github.com/truillet/uftmip/blob/master/cesi/transmission.pdf)
-* [Travaux Dirigés]() **à venir**
+* *Travaux Dirigés*
+   * [Codes correcteurs et détecteurs d'erreur](https://github.com/truillet/uftmip/blob/master/cesi/Codes_detecteurs_correcteurs_erreurs.pdf)
+   * **le reste à venir**
 
 ## Liens
 * [150 ans de télécomnunications](https://www.youtube.com/watch?v=zPWalbj0o2E)
