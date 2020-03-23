@@ -2,8 +2,8 @@
 * [Introduction aux réseaux informatiques](https://github.com/truillet/uftmip/blob/master/cesi/introduction_reseaux.pdf)
 * [Transmission des données](https://github.com/truillet/uftmip/blob/master/cesi/transmission.pdf)
 * *Travaux Dirigés*
-   * [Codes correcteurs et détecteurs d'erreur](https://github.com/truillet/uftmip/blob/master/cesi/Codes_detecteurs_correcteurs_erreurs.pdf)
-   * **le reste à venir**
+   * [Codes correcteurs et détecteurs d'erreur](https://github.com/truillet/uftmip/blob/master/cesi/Codes_detecteurs_correcteurs_erreurs.pdf) et [corrigé](https://github.com/truillet/uftmip/blob/master/cesi/Codes_detecteurs_correcteurs_erreurs_CORRIGE.pdf)
+
 
 ## Liens
 * [150 ans de télécomnunications](https://www.youtube.com/watch?v=zPWalbj0o2E)
