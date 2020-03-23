@@ -13,5 +13,6 @@
 # Réseaux 2ème année
 * [Introduction à la sécurité informatique](https://github.com/truillet/uftmip/blob/master/cesi/Introduction_Generale_Annee2.pdf)
 * [Les réseaux informatiques](https://github.com/truillet/uftmip/blob/master/cesi/Reseaux_Informatiques_Annee2.pdf)
-* [Travaux Dirigés]() **à venir**
+* *Travaux Dirigés*
+   * [adresse ipv4](https://github.com/truillet/uftmip/blob/master/cesi/adresses_ipv4.pdf)
 * [Travaux Pratiques](https://github.com/truillet/uftmip/blob/master/cesi/TP_Reseaux_1.4_Annee2.pdf)
