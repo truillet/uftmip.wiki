@@ -15,7 +15,8 @@
 * [Méthodes et outils de conception participative avec des utilisateurs non-voyants](https://hal-enac.archives-ouvertes.fr/hal-00940952/document), IHM 2010, pp. 66-72
 
 ## [Processing.org](https://wwww.processing.org)
-* [support de cours](https://github.com/truillet/uftmip/blob/master/m2ice/Cours/introduction_processing.pdf)
+* [Introduction à Processing](https://github.com/truillet/uftmip/blob/master/m2ice/Cours/introduction_processing.pdf)
+* [Processing](https://github.com/truillet/upssitech/blob/master/SRI/1A/Cours/C_processing.org_2.3.pdf)
 
 ### Quelques exemples avancés en Processing
  * [tas de code - des exemples en Processing](https://github.com/truillet/tas_de_code)
