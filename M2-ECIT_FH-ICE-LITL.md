@@ -10,6 +10,7 @@
 * [50 ans d'interaction homme-machine](https://interstices.info/50-ans-dinteraction-homme-machine-retours-vers-le-futur/)
 * [Reimagining Participatory Design](http://interactions.acm.org/archive/view/january-february-2019/reimagining-participatory-design), ACM Interactions, January-February 2019, p.26
 * [Pourquoi les techniques de brainstorming ne fonctionnent pas ?](https://blog.trello.com/fr/techniques-de-brainstorming)
+* [Proxemic Interactions](http://interactions.acm.org/archive/view/january-february-2011/proxemic-interactions1), ACM Interactions, January-February 2011, p.42
 
 * [ACM Interactions Magazine](http://interactions.acm.org/)
 * [Méthodes et outils de conception participative avec des utilisateurs non-voyants](https://hal-enac.archives-ouvertes.fr/hal-00940952/document), IHM 2010, pp. 66-72
