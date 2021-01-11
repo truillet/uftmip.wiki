@@ -3,7 +3,7 @@
 ## Introduction à l'interaction homme-machine
 * [support de cours](https://github.com/truillet/uftmip/blob/master/m2ice/Cours/survol_ihm_3_6.pdf)
 
-* [conception de systèmes interactifs](https://github.com/truillet/upssitech/blob/master/SRI/1A/TD/CSI_v1.9.pdf)
+* [conception de systèmes interactifs](https://github.com/truillet/uftmip/blob/master/m2ice/Cours/CSI_v1.9.pdf)
 * [bureau d'études/TP](https://github.com/truillet/uftmip/blob/master/m2ice/TP/BE_prototypage_2021_UT2J.pdf)
 
 ### Quelques liens "à lire"
