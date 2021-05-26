@@ -15,4 +15,4 @@
 * [Les réseaux informatiques](https://github.com/truillet/uftmip/blob/master/cesi/Reseaux_Informatiques_Annee2.pdf)
 * *Travaux Dirigés*
    * [Adresses ipv4](https://github.com/truillet/uftmip/blob/master/cesi/adresses_ipv4.pdf)
-* [Travaux Pratiques](https://github.com/truillet/uftmip/blob/master/cesi/TP_Reseaux_1.4_Annee2.pdf)
+* [Travaux Pratiques](https://github.com/truillet/uftmip/blob/master/cesi/TP_TCP_IP.pdf)
